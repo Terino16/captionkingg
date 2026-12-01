@@ -39,3 +39,23 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# allow the safe example env file
+!.env.example
+
+# local render outputs
+out.mp4
+/out/
+
+# local transcription fixtures
+/fixtures/local/
+/public/local/
+
+# videos (keep only the dev placeholder)
+*.mp4
+*.mov
+!public/sample.mp4
+
+# synced self-hosted fonts and local font kits (only fonts/fontshare.manifest.json is committed)
+/public/fonts/
+/font-kits/

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="67 212 866 368" width="866" height="368">
+  <title>King</title>
+  <g transform="translate(192 560)" fill="#000000">
+    <rect x="-105" y="-250" width="56" height="250"/>
+    <rect x="-7" y="-308" width="112" height="56"/>
+    <polygon points="-55,-181 -55,-125 13,-252 13,-308"/>
+    <rect x="-7" y="-56" width="112" height="56"/>
+    <polygon points="-55,-125 -55,-69 13,0 13,-56"/>
+  </g>
+  <g fill="#73C1E7">
+    <rect x="319" y="360" width="56" height="200"/>
+    <circle cx="347" cy="302" r="26"/>
+  </g>
+  <g transform="translate(518 560)" fill="#F299BF">
+    <rect x="-121" y="-202" width="56" height="202"/>
+    <rect x="65" y="-328" width="56" height="328"/>
+    <polygon points="-73,-202 -73,-146 75,0 75,-56"/>
+  </g>
+  <g transform="translate(787 560)" fill="#000000">
+    <rect x="-126" y="-218" width="252" height="62"/>
+    <rect x="-126" y="-218" width="62" height="218"/>
+    <rect x="-126" y="-62" width="252" height="62"/>
+    <rect x="64" y="-218" width="62" height="84"/>
+    <rect x="-14" y="-118" width="140" height="62"/>
+  </g>
+</svg>

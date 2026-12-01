@@ -1,0 +1,94 @@
+{
+  "id": "pacifico",
+  "version": 1,
+  "name": "Pacifico",
+  "font": {
+    "family": "Pacifico",
+    "weight": 400,
+    "sizePx": 100,
+    "lineHeight": 1.35,
+    "letterSpacingPx": 0,
+    "casing": "none"
+  },
+  "layout": {
+    "anchor": "bottom",
+    "yPct": 16,
+    "maxWidthPct": 88,
+    "align": "center",
+    "maxWordsPerLine": 3,
+    "maxCharsPerLine": 16,
+    "maxLines": 2
+  },
+  "fill": {
+    "type": "solid",
+    "color": "#F4B6D0"
+  },
+  "stroke": null,
+  "shadows": [
+    {
+      "xPx": 0,
+      "yPx": 4,
+      "blurPx": 14,
+      "color": "rgba(0, 0, 0, 0.4)"
+    }
+  ],
+  "glow": null,
+  "background": null,
+  "activeWord": {
+    "mode": "none"
+  },
+  "animation": {
+    "in": "fade",
+    "out": "none",
+    "durationMs": 180,
+    "perWordStaggerMs": 0
+  },
+  "looks": {
+    "normal": {
+      "fontFamily": "Pacifico",
+      "fontWeight": 400,
+      "sizePx": 100,
+      "lineHeight": 1.35,
+      "letterSpacingPx": 0,
+      "casing": "none",
+      "fill": {
+        "type": "solid",
+        "color": "#F4B6D0"
+      },
+      "stroke": null,
+      "shadows": [
+        {
+          "xPx": 0,
+          "yPx": 4,
+          "blurPx": 14,
+          "color": "rgba(0, 0, 0, 0.4)"
+        }
+      ],
+      "layout": "inline"
+    },
+    "special": {
+      "fontFamily": "Pacifico",
+      "fontWeight": 400,
+      "sizePx": 118,
+      "lineHeight": 1.35,
+      "letterSpacingPx": 0,
+      "casing": "none",
+      "fill": {
+        "type": "solid",
+        "color": "#F4B6D0"
+      },
+      "stroke": null,
+      "shadows": [
+        {
+          "xPx": 0,
+          "yPx": 4,
+          "blurPx": 14,
+          "color": "rgba(0, 0, 0, 0.4)"
+        }
+      ],
+      "layout": "inline"
+    },
+    "altColor": "#FFFFFF",
+    "maxColoredPerPage": 1
+  }
+}

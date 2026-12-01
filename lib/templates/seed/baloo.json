@@ -1,0 +1,103 @@
+{
+  "id": "baloo",
+  "version": 1,
+  "name": "Baloo 2",
+  "font": {
+    "family": "Baloo 2",
+    "weight": 800,
+    "sizePx": 96,
+    "lineHeight": 1.05,
+    "letterSpacingPx": 0,
+    "casing": "none"
+  },
+  "layout": {
+    "anchor": "bottom",
+    "yPct": 16,
+    "maxWidthPct": 88,
+    "align": "center",
+    "maxWordsPerLine": 3,
+    "maxCharsPerLine": 14,
+    "maxLines": 2
+  },
+  "fill": {
+    "type": "solid",
+    "color": "#FFFFFF"
+  },
+  "stroke": null,
+  "shadows": [
+    {
+      "xPx": 0,
+      "yPx": 4,
+      "blurPx": 14,
+      "color": "rgba(0, 0, 0, 0.4)"
+    }
+  ],
+  "glow": null,
+  "background": null,
+  "activeWord": {
+    "mode": "none"
+  },
+  "animation": {
+    "in": "scaleUp",
+    "out": "fadeShrink",
+    "durationMs": 140,
+    "spring": {
+      "damping": 200,
+      "stiffness": 520,
+      "mass": 0.7
+    },
+    "perWordStaggerMs": 0,
+    "unit": "word",
+    "fromScale": 0.86,
+    "opacityFrames": 2,
+    "originY": "center"
+  },
+  "looks": {
+    "normal": {
+      "fontFamily": "Baloo 2",
+      "fontWeight": 800,
+      "sizePx": 96,
+      "lineHeight": 1.05,
+      "letterSpacingPx": 0,
+      "casing": "none",
+      "fill": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "stroke": null,
+      "shadows": [
+        {
+          "xPx": 0,
+          "yPx": 4,
+          "blurPx": 14,
+          "color": "rgba(0, 0, 0, 0.4)"
+        }
+      ],
+      "layout": "inline"
+    },
+    "special": {
+      "fontFamily": "Baloo 2",
+      "fontWeight": 800,
+      "sizePx": 113,
+      "lineHeight": 1.05,
+      "letterSpacingPx": 0,
+      "casing": "none",
+      "fill": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "stroke": null,
+      "shadows": [
+        {
+          "xPx": 0,
+          "yPx": 4,
+          "blurPx": 14,
+          "color": "rgba(0, 0, 0, 0.4)"
+        }
+      ],
+      "layout": "inline"
+    },
+    "altColor": "#FFFFFF",
+    "maxColoredPerPage": 1
+  }
+}

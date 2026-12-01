@@ -1,0 +1,83 @@
+{
+  "id": "caveat",
+  "version": 1,
+  "name": "Caveat",
+  "font": {
+    "family": "Caveat",
+    "weight": 700,
+    "sizePx": 104,
+    "lineHeight": 1.16,
+    "letterSpacingPx": 0,
+    "casing": "none"
+  },
+  "layout": {
+    "anchor": "bottom",
+    "yPct": 16,
+    "maxWidthPct": 88,
+    "align": "center",
+    "maxWordsPerLine": 3,
+    "maxCharsPerLine": 16,
+    "maxLines": 2
+  },
+  "fill": {
+    "type": "solid",
+    "color": "#E8E000"
+  },
+  "stroke": null,
+  "shadows": [],
+  "glow": null,
+  "background": null,
+  "activeWord": {
+    "mode": "none"
+  },
+  "animation": {
+    "in": "fade",
+    "out": "none",
+    "durationMs": 180,
+    "perWordStaggerMs": 0
+  },
+  "looks": {
+    "normal": {
+      "fontFamily": "Caveat",
+      "fontWeight": 700,
+      "sizePx": 104,
+      "lineHeight": 1.16,
+      "letterSpacingPx": 0,
+      "casing": "none",
+      "fill": {
+        "type": "solid",
+        "color": "#E8E000"
+      },
+      "stroke": null,
+      "shadows": [],
+      "layout": "inline",
+      "dropShadow": {
+        "yPx": 4,
+        "blurPx": 10,
+        "color": "#E8E000"
+      }
+    },
+    "special": {
+      "fontFamily": "Caveat",
+      "fontWeight": 700,
+      "sizePx": 124,
+      "lineHeight": 1.16,
+      "letterSpacingPx": 0,
+      "casing": "none",
+      "fill": {
+        "type": "solid",
+        "color": "#E8E000"
+      },
+      "stroke": null,
+      "shadows": [],
+      "layout": "inline",
+      "dropShadow": {
+        "yPx": 4,
+        "blurPx": 10,
+        "color": "#E8E000"
+      }
+    },
+    "altColor": "#FFFFFF",
+    "maxColoredPerPage": 1
+  }
+}

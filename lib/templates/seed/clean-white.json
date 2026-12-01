@@ -1,0 +1,103 @@
+{
+  "id": "clean-white",
+  "version": 1,
+  "name": "Clean white",
+  "font": {
+    "family": "Montserrat",
+    "weight": 600,
+    "sizePx": 68,
+    "lineHeight": 1.15,
+    "letterSpacingPx": 0,
+    "casing": "none"
+  },
+  "layout": {
+    "anchor": "bottom",
+    "yPct": 18,
+    "maxWidthPct": 86,
+    "align": "center",
+    "maxWordsPerLine": 3,
+    "maxCharsPerLine": 22,
+    "maxLines": 2
+  },
+  "fill": {
+    "type": "solid",
+    "color": "#FFFFFF"
+  },
+  "stroke": {
+    "color": "#141414",
+    "widthPx": 6
+  },
+  "shadows": [
+    {
+      "xPx": 0,
+      "yPx": 3,
+      "blurPx": 10,
+      "color": "rgba(0, 0, 0, 0.45)"
+    }
+  ],
+  "glow": null,
+  "background": null,
+  "activeWord": {
+    "mode": "none"
+  },
+  "animation": {
+    "in": "fade",
+    "out": "none",
+    "durationMs": 180,
+    "perWordStaggerMs": 0
+  },
+  "looks": {
+    "normal": {
+      "fontFamily": "Montserrat",
+      "fontWeight": 600,
+      "sizePx": 68,
+      "lineHeight": 1.15,
+      "letterSpacingPx": 0,
+      "casing": "none",
+      "fill": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "stroke": {
+        "color": "#141414",
+        "widthPx": 6
+      },
+      "shadows": [
+        {
+          "xPx": 0,
+          "yPx": 3,
+          "blurPx": 10,
+          "color": "rgba(0, 0, 0, 0.45)"
+        }
+      ],
+      "layout": "inline"
+    },
+    "special": {
+      "fontFamily": "Montserrat",
+      "fontWeight": 600,
+      "sizePx": 82,
+      "lineHeight": 1.15,
+      "letterSpacingPx": 0,
+      "casing": "none",
+      "fill": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "stroke": {
+        "color": "#141414",
+        "widthPx": 6
+      },
+      "shadows": [
+        {
+          "xPx": 0,
+          "yPx": 3,
+          "blurPx": 10,
+          "color": "rgba(0, 0, 0, 0.45)"
+        }
+      ],
+      "layout": "inline"
+    },
+    "altColor": "#FFFFFF",
+    "maxColoredPerPage": 1
+  }
+}

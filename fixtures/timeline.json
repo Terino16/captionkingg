@@ -1,0 +1,359 @@
+{
+  "timeline": {
+    "schemaVersion": 1,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "durationMs": 12000,
+    "tracks": [
+      {
+        "id": "t1",
+        "type": "video",
+        "clips": [
+          {
+            "id": "c1",
+            "type": "video",
+            "src": "https://example.com/sample.mp4",
+            "srcKey": "public/sample.mp4",
+            "startMs": 0,
+            "inMs": 0,
+            "outMs": 12000,
+            "volume": 1,
+            "effects": []
+          }
+        ]
+      },
+      {
+        "id": "t2",
+        "type": "captions",
+        "templateId": "clean-white",
+        "templateVersion": 1,
+        "templateOverrides": {},
+        "language": "en",
+        "direction": "ltr",
+        "words": [
+          {
+            "id": "w1",
+            "text": "Stop",
+            "startMs": 200,
+            "endMs": 500,
+            "edited": false
+          },
+          {
+            "id": "w2",
+            "text": "scrolling",
+            "startMs": 500,
+            "endMs": 1175,
+            "edited": false
+          },
+          {
+            "id": "w3",
+            "text": "if",
+            "startMs": 1175,
+            "endMs": 1325,
+            "edited": false
+          },
+          {
+            "id": "w4",
+            "text": "you",
+            "startMs": 1325,
+            "endMs": 1550,
+            "edited": false
+          },
+          {
+            "id": "w5",
+            "text": "want",
+            "startMs": 1550,
+            "endMs": 1850,
+            "edited": false
+          },
+          {
+            "id": "w6",
+            "text": "captions",
+            "startMs": 1850,
+            "endMs": 2450,
+            "edited": false
+          },
+          {
+            "id": "w7",
+            "text": "that",
+            "startMs": 2450,
+            "endMs": 2750,
+            "edited": false
+          },
+          {
+            "id": "w8",
+            "text": "match",
+            "startMs": 2750,
+            "endMs": 3125,
+            "edited": false
+          },
+          {
+            "id": "w9",
+            "text": "your",
+            "startMs": 3125,
+            "endMs": 3425,
+            "edited": false
+          },
+          {
+            "id": "w10",
+            "text": "voice.",
+            "startMs": 3425,
+            "endMs": 3800,
+            "edited": false
+          },
+          {
+            "id": "w11",
+            "text": "Clean",
+            "startMs": 4220,
+            "endMs": 4693,
+            "edited": false
+          },
+          {
+            "id": "w12",
+            "text": "white",
+            "startMs": 4693,
+            "endMs": 5166,
+            "edited": false
+          },
+          {
+            "id": "w13",
+            "text": "text,",
+            "startMs": 5166,
+            "endMs": 5544,
+            "edited": false
+          },
+          {
+            "id": "w14",
+            "text": "a",
+            "startMs": 5544,
+            "endMs": 5639,
+            "edited": false
+          },
+          {
+            "id": "w15",
+            "text": "bold",
+            "startMs": 5639,
+            "endMs": 6017,
+            "edited": false
+          },
+          {
+            "id": "w16",
+            "text": "yellow",
+            "startMs": 6017,
+            "endMs": 6584,
+            "edited": false
+          },
+          {
+            "id": "w17",
+            "text": "pop,",
+            "startMs": 6584,
+            "endMs": 6868,
+            "edited": false
+          },
+          {
+            "id": "w18",
+            "text": "and",
+            "startMs": 6868,
+            "endMs": 7152,
+            "edited": false
+          },
+          {
+            "id": "w19",
+            "text": "a",
+            "startMs": 7152,
+            "endMs": 7247,
+            "edited": false
+          },
+          {
+            "id": "w20",
+            "text": "neon",
+            "startMs": 7247,
+            "endMs": 7625,
+            "edited": false
+          },
+          {
+            "id": "w21",
+            "text": "glow.",
+            "startMs": 7625,
+            "endMs": 8000,
+            "edited": false
+          },
+          {
+            "id": "w22",
+            "text": "Switch",
+            "startMs": 8420,
+            "endMs": 8826,
+            "edited": false
+          },
+          {
+            "id": "w23",
+            "text": "templates",
+            "startMs": 8826,
+            "endMs": 9436,
+            "edited": false
+          },
+          {
+            "id": "w24",
+            "text": "and",
+            "startMs": 9436,
+            "endMs": 9639,
+            "edited": false
+          },
+          {
+            "id": "w25",
+            "text": "the",
+            "startMs": 9639,
+            "endMs": 9842,
+            "edited": false
+          },
+          {
+            "id": "w26",
+            "text": "words",
+            "startMs": 9842,
+            "endMs": 10181,
+            "edited": false
+          },
+          {
+            "id": "w27",
+            "text": "stay",
+            "startMs": 10181,
+            "endMs": 10452,
+            "edited": false
+          },
+          {
+            "id": "w28",
+            "text": "locked",
+            "startMs": 10452,
+            "endMs": 10858,
+            "edited": false
+          },
+          {
+            "id": "w29",
+            "text": "to",
+            "startMs": 10858,
+            "endMs": 10993,
+            "edited": false
+          },
+          {
+            "id": "w30",
+            "text": "speech.",
+            "startMs": 10993,
+            "endMs": 11400,
+            "edited": false
+          }
+        ],
+        "lines": [
+          {
+            "id": "l1",
+            "wordIds": [
+              "w1",
+              "w2"
+            ],
+            "startMs": 200,
+            "endMs": 1175
+          },
+          {
+            "id": "l2",
+            "wordIds": [
+              "w3",
+              "w4",
+              "w5"
+            ],
+            "startMs": 1175,
+            "endMs": 1850
+          },
+          {
+            "id": "l3",
+            "wordIds": [
+              "w6",
+              "w7",
+              "w8"
+            ],
+            "startMs": 1850,
+            "endMs": 3125
+          },
+          {
+            "id": "l4",
+            "wordIds": [
+              "w9",
+              "w10"
+            ],
+            "startMs": 3125,
+            "endMs": 3800
+          },
+          {
+            "id": "l5",
+            "wordIds": [
+              "w11",
+              "w12",
+              "w13"
+            ],
+            "startMs": 4220,
+            "endMs": 5544
+          },
+          {
+            "id": "l6",
+            "wordIds": [
+              "w14",
+              "w15",
+              "w16"
+            ],
+            "startMs": 5544,
+            "endMs": 6584
+          },
+          {
+            "id": "l7",
+            "wordIds": [
+              "w17",
+              "w18",
+              "w19"
+            ],
+            "startMs": 6584,
+            "endMs": 7247
+          },
+          {
+            "id": "l8",
+            "wordIds": [
+              "w20",
+              "w21"
+            ],
+            "startMs": 7247,
+            "endMs": 8000
+          },
+          {
+            "id": "l9",
+            "wordIds": [
+              "w22",
+              "w23",
+              "w24"
+            ],
+            "startMs": 8420,
+            "endMs": 9639
+          },
+          {
+            "id": "l10",
+            "wordIds": [
+              "w25",
+              "w26",
+              "w27"
+            ],
+            "startMs": 9639,
+            "endMs": 10452
+          },
+          {
+            "id": "l11",
+            "wordIds": [
+              "w28",
+              "w29",
+              "w30"
+            ],
+            "startMs": 10452,
+            "endMs": 11400
+          }
+        ]
+      }
+    ]
+  },
+  "template": "clean-white"
+}

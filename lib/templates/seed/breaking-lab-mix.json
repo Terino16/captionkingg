@@ -1,0 +1,140 @@
+{
+  "id": "breaking-lab-mix",
+  "version": 1,
+  "name": "Breaking Lab",
+  "font": {
+    "family": "Playfair Display",
+    "weight": 800,
+    "sizePx": 106,
+    "lineHeight": 0.9,
+    "letterSpacingPx": -3.5,
+    "casing": "none"
+  },
+  "layout": {
+    "anchor": "bottom",
+    "yPct": 16,
+    "maxWidthPct": 86,
+    "align": "center",
+    "maxWordsPerLine": 5,
+    "maxCharsPerLine": 28,
+    "maxLines": 3
+  },
+  "fill": {
+    "type": "gradient",
+    "angleDeg": 180,
+    "stops": [
+      {
+        "at": 0,
+        "color": "#FFFFFF"
+      },
+      {
+        "at": 1,
+        "color": "#E4E4E4"
+      }
+    ]
+  },
+  "stroke": null,
+  "shadows": [
+    {
+      "xPx": 0,
+      "yPx": 6,
+      "blurPx": 18,
+      "color": "rgba(0, 0, 0, 0.45)"
+    }
+  ],
+  "glow": null,
+  "background": null,
+  "activeWord": {
+    "mode": "none"
+  },
+  "animation": {
+    "in": "scaleUp",
+    "out": "fadeShrink",
+    "durationMs": 140,
+    "spring": {
+      "damping": 200,
+      "stiffness": 520,
+      "mass": 0.7
+    },
+    "perWordStaggerMs": 0,
+    "unit": "word",
+    "fromScale": 0.86,
+    "opacityFrames": 2,
+    "originY": "center"
+  },
+  "timing": {
+    "leadMs": 60,
+    "maxHoldMs": 80
+  },
+  "looks": {
+    "normal": {
+      "fontFamily": "Playfair Display",
+      "fontWeight": 800,
+      "sizePx": 106,
+      "lineHeight": 0.9,
+      "letterSpacingPx": -3.5,
+      "casing": "none",
+      "fill": {
+        "type": "gradient",
+        "angleDeg": 180,
+        "stops": [
+          {
+            "at": 0,
+            "color": "#FFFFFF"
+          },
+          {
+            "at": 1,
+            "color": "#E4E4E4"
+          }
+        ]
+      },
+      "stroke": null,
+      "shadows": [
+        {
+          "xPx": 0,
+          "yPx": 6,
+          "blurPx": 18,
+          "color": "rgba(0, 0, 0, 0.45)"
+        }
+      ],
+      "layout": "inline"
+    },
+    "special": {
+      "fontFamily": "Inter",
+      "fontWeight": 700,
+      "scale": 0.8679245283018868,
+      "sizePx": 92,
+      "lineHeight": 0.92,
+      "letterSpacingPx": -2.5,
+      "casing": "none",
+      "fill": {
+        "type": "solid",
+        "color": "#4ADE80"
+      },
+      "stroke": null,
+      "shadows": [
+        {
+          "xPx": 0,
+          "yPx": 6,
+          "blurPx": 18,
+          "color": "rgba(0, 0, 0, 0.52)"
+        },
+        {
+          "xPx": 0,
+          "yPx": 2,
+          "blurPx": 6,
+          "color": "rgba(0, 0, 0, 0.35)"
+        }
+      ],
+      "glow": null,
+      "layout": "overlapRun",
+      "overlapPrevPx": 12,
+      "fitMaxWidthPx": 540,
+      "zIndex": 2,
+      "italic": false
+    },
+    "specialFont": "Inter",
+    "altColor": "#FFFFFF",
+    "maxColoredPerPage": 1
+  }
+}

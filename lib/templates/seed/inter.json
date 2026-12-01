@@ -1,0 +1,94 @@
+{
+  "id": "inter",
+  "version": 1,
+  "name": "Inter",
+  "font": {
+    "family": "Inter",
+    "weight": 600,
+    "sizePx": 96,
+    "lineHeight": 1.05,
+    "letterSpacingPx": -1,
+    "casing": "none"
+  },
+  "layout": {
+    "anchor": "bottom",
+    "yPct": 16,
+    "maxWidthPct": 88,
+    "align": "center",
+    "maxWordsPerLine": 3,
+    "maxCharsPerLine": 18,
+    "maxLines": 2
+  },
+  "fill": {
+    "type": "solid",
+    "color": "#FFFFFF"
+  },
+  "stroke": null,
+  "shadows": [
+    {
+      "xPx": 0,
+      "yPx": 4,
+      "blurPx": 14,
+      "color": "rgba(0, 0, 0, 0.4)"
+    }
+  ],
+  "glow": null,
+  "background": null,
+  "activeWord": {
+    "mode": "none"
+  },
+  "animation": {
+    "in": "fade",
+    "out": "none",
+    "durationMs": 180,
+    "perWordStaggerMs": 0
+  },
+  "looks": {
+    "normal": {
+      "fontFamily": "Inter",
+      "fontWeight": 600,
+      "sizePx": 96,
+      "lineHeight": 1.05,
+      "letterSpacingPx": -1,
+      "casing": "none",
+      "fill": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "stroke": null,
+      "shadows": [
+        {
+          "xPx": 0,
+          "yPx": 4,
+          "blurPx": 14,
+          "color": "rgba(0, 0, 0, 0.4)"
+        }
+      ],
+      "layout": "inline"
+    },
+    "special": {
+      "fontFamily": "Inter",
+      "fontWeight": 600,
+      "sizePx": 113,
+      "lineHeight": 1.05,
+      "letterSpacingPx": -1,
+      "casing": "none",
+      "fill": {
+        "type": "solid",
+        "color": "#FFFFFF"
+      },
+      "stroke": null,
+      "shadows": [
+        {
+          "xPx": 0,
+          "yPx": 4,
+          "blurPx": 14,
+          "color": "rgba(0, 0, 0, 0.4)"
+        }
+      ],
+      "layout": "inline"
+    },
+    "altColor": "#FFFFFF",
+    "maxColoredPerPage": 1
+  }
+}

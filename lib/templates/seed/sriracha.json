@@ -1,0 +1,92 @@
+{
+  "id": "sriracha",
+  "version": 1,
+  "name": "Sriracha",
+  "font": {
+    "family": "Sriracha",
+    "weight": 400,
+    "sizePx": 90,
+    "lineHeight": 1.18,
+    "letterSpacingPx": 0,
+    "casing": "none"
+  },
+  "layout": {
+    "anchor": "bottom",
+    "yPct": 16,
+    "maxWidthPct": 88,
+    "align": "center",
+    "maxWordsPerLine": 3,
+    "maxCharsPerLine": 16,
+    "maxLines": 2
+  },
+  "fill": {
+    "type": "solid",
+    "color": "#D2F000"
+  },
+  "stroke": null,
+  "shadows": [],
+  "glow": null,
+  "background": null,
+  "activeWord": {
+    "mode": "none"
+  },
+  "animation": {
+    "in": "scaleUp",
+    "out": "fadeShrink",
+    "durationMs": 140,
+    "spring": {
+      "damping": 200,
+      "stiffness": 520,
+      "mass": 0.7
+    },
+    "perWordStaggerMs": 0,
+    "unit": "word",
+    "fromScale": 0.86,
+    "opacityFrames": 2,
+    "originY": "center"
+  },
+  "looks": {
+    "normal": {
+      "fontFamily": "Sriracha",
+      "fontWeight": 400,
+      "sizePx": 90,
+      "lineHeight": 1.18,
+      "letterSpacingPx": 0,
+      "casing": "none",
+      "fill": {
+        "type": "solid",
+        "color": "#D2F000"
+      },
+      "stroke": null,
+      "shadows": [],
+      "layout": "inline",
+      "dropShadow": {
+        "yPx": 4,
+        "blurPx": 10,
+        "color": "#D2F000"
+      }
+    },
+    "special": {
+      "fontFamily": "Sriracha",
+      "fontWeight": 400,
+      "sizePx": 110,
+      "lineHeight": 1.18,
+      "letterSpacingPx": 0,
+      "casing": "none",
+      "fill": {
+        "type": "solid",
+        "color": "#D2F000"
+      },
+      "stroke": null,
+      "shadows": [],
+      "layout": "inline",
+      "dropShadow": {
+        "yPx": 4,
+        "blurPx": 10,
+        "color": "#D2F000"
+      }
+    },
+    "altColor": "#FFFFFF",
+    "maxColoredPerPage": 1
+  }
+}

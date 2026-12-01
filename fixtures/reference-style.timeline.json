@@ -1,0 +1,71 @@
+{
+  "template": "hot-script",
+  "timeline": {
+    "schemaVersion": 1,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "durationMs": 9000,
+    "tracks": [
+      {
+        "id": "video",
+        "type": "video",
+        "clips": [
+          {
+            "id": "clip-1",
+            "type": "video",
+            "src": "https://example.com/sample.mp4",
+            "srcKey": "public/sample.mp4",
+            "startMs": 0,
+            "inMs": 0,
+            "outMs": 9000,
+            "volume": 1,
+            "effects": []
+          }
+        ]
+      },
+      {
+        "id": "captions",
+        "type": "captions",
+        "templateId": "hot-script",
+        "templateVersion": 1,
+        "templateOverrides": {},
+        "language": "en",
+        "direction": "ltr",
+        "words": [
+          { "id": "w_0", "text": "I", "startMs": 67, "endMs": 180, "edited": false },
+          { "id": "w_1", "text": "left", "startMs": 200, "endMs": 380, "edited": false },
+          { "id": "w_2", "text": "my", "startMs": 400, "endMs": 600, "edited": false },
+
+          { "id": "w_3", "text": "$30,000", "startMs": 733, "endMs": 847, "edited": false, "style": "hot" },
+          { "id": "w_4", "text": "Business", "startMs": 867, "endMs": 1800, "edited": false, "style": "scriptWhite" },
+
+          { "id": "w_5", "text": "to", "startMs": 1867, "endMs": 1980, "edited": false },
+          { "id": "w_6", "text": "go", "startMs": 2000, "endMs": 2113, "edited": false },
+          { "id": "w_7", "text": "all", "startMs": 2133, "endMs": 2247, "edited": false },
+          { "id": "w_8", "text": "in", "startMs": 2267, "endMs": 3250, "edited": false },
+
+          { "id": "w_9", "text": "And", "startMs": 5400, "endMs": 5580, "edited": false },
+          { "id": "w_10", "text": "to", "startMs": 5600, "endMs": 5780, "edited": false },
+          { "id": "w_11", "text": "Be", "startMs": 5800, "endMs": 5930, "edited": false },
+          { "id": "w_12", "text": "honest", "startMs": 5950, "endMs": 6030, "edited": false },
+          { "id": "w_13", "text": "the", "startMs": 6050, "endMs": 6130, "edited": false, "style": "script" },
+          { "id": "w_14", "text": "decision", "startMs": 6150, "endMs": 6550, "edited": false, "style": "script" },
+
+          { "id": "w_15", "text": "came", "startMs": 6600, "endMs": 6750, "edited": false },
+
+          { "id": "w_16", "text": "Pure", "startMs": 7000, "endMs": 7350, "edited": false },
+          { "id": "w_17", "text": "Burnout.", "startMs": 7600, "endMs": 8500, "edited": false, "style": "script" }
+        ],
+        "lines": [
+          { "id": "l_0", "wordIds": ["w_0", "w_1", "w_2"], "startMs": 67, "endMs": 600 },
+          { "id": "l_1", "wordIds": ["w_3", "w_4"], "startMs": 733, "endMs": 1800 },
+          { "id": "l_2", "wordIds": ["w_5", "w_6", "w_7", "w_8"], "startMs": 1867, "endMs": 3250 },
+          { "id": "l_3", "wordIds": ["w_9", "w_10", "w_11", "w_12", "w_13", "w_14"], "startMs": 5400, "endMs": 6550 },
+          { "id": "l_4", "wordIds": ["w_15"], "startMs": 6600, "endMs": 6750 },
+          { "id": "l_5", "wordIds": ["w_16", "w_17"], "startMs": 7000, "endMs": 8500 }
+        ]
+      }
+    ]
+  }
+}

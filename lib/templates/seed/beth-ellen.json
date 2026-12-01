@@ -1,0 +1,83 @@
+{
+  "id": "beth-ellen",
+  "version": 1,
+  "name": "Beth Ellen",
+  "font": {
+    "family": "Beth Ellen",
+    "weight": 400,
+    "sizePx": 92,
+    "lineHeight": 1.32,
+    "letterSpacingPx": 0,
+    "casing": "none"
+  },
+  "layout": {
+    "anchor": "bottom",
+    "yPct": 16,
+    "maxWidthPct": 88,
+    "align": "center",
+    "maxWordsPerLine": 3,
+    "maxCharsPerLine": 16,
+    "maxLines": 2
+  },
+  "fill": {
+    "type": "solid",
+    "color": "#E4FF33"
+  },
+  "stroke": null,
+  "shadows": [],
+  "glow": null,
+  "background": null,
+  "activeWord": {
+    "mode": "none"
+  },
+  "animation": {
+    "in": "fade",
+    "out": "none",
+    "durationMs": 180,
+    "perWordStaggerMs": 0
+  },
+  "looks": {
+    "normal": {
+      "fontFamily": "Beth Ellen",
+      "fontWeight": 400,
+      "sizePx": 92,
+      "lineHeight": 1.32,
+      "letterSpacingPx": 0,
+      "casing": "none",
+      "fill": {
+        "type": "solid",
+        "color": "#E4FF33"
+      },
+      "stroke": null,
+      "shadows": [],
+      "layout": "inline",
+      "dropShadow": {
+        "yPx": 4,
+        "blurPx": 10,
+        "color": "#E4FF33"
+      }
+    },
+    "special": {
+      "fontFamily": "Beth Ellen",
+      "fontWeight": 400,
+      "sizePx": 112,
+      "lineHeight": 1.32,
+      "letterSpacingPx": 0,
+      "casing": "none",
+      "fill": {
+        "type": "solid",
+        "color": "#E4FF33"
+      },
+      "stroke": null,
+      "shadows": [],
+      "layout": "inline",
+      "dropShadow": {
+        "yPx": 4,
+        "blurPx": 10,
+        "color": "#E4FF33"
+      }
+    },
+    "altColor": "#FFFFFF",
+    "maxColoredPerPage": 1
+  }
+}
