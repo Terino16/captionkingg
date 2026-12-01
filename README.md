@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Captioner (working name)
 
-## Getting Started
+Web app where creators upload a reel, get accurate multilingual captions with styled templates (font, glow, shadow, animation), edit them, and export a captioned video.
 
-First, run the development server:
+This repo is built with Next.js (App Router, TypeScript) and renders exports with Remotion Lambda on AWS.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Read these in order
+
+1. `docs/MANUAL_SETUP.md` - things only you can do (accounts, AWS, keys). Do this first.
+2. `docs/PRD_MVP.md` - what the MVP is and is not.
+3. `docs/ARCHITECTURE.md` - how the pieces fit, and why.
+4. `docs/TIMELINE_SCHEMA.md` - the project data model. This is the most important contract.
+5. `docs/TEMPLATES.md` - caption template JSON.
+6. `docs/CAPTION_SYNC.md` - how words stay in sync with speech.
+7. `docs/REMOTION_LAMBDA.md` - render pipeline details and gotchas.
+8. `docs/DATA_MODEL.md` - Convex tables and access rules.
+9. `docs/BUILD_PLAN.md` - ordered milestones with a Cursor prompt for each.
+10. `AGENTS.md` - rules Cursor must follow. Keep it in the repo root.
+
+## Core idea in one paragraph
+
+Every project is a **timeline JSON**. A frame of output is a pure function of that JSON and the frame number: `render(timeline, frame)`. The browser preview (`@remotion/player`) and the server export (Remotion Lambda) run the same React composition, so preview and export match. New features (transitions, AI-generated inserts, more effects) are new clip types and layers in the timeline, not a new renderer.
+
+## Stack
+
+| Concern | Choice |
+|---|---|
+| Web app | Next.js (App Router), TypeScript, Tailwind, shadcn/ui |
+| Auth | Clerk |
+| Backend and database | Convex (documents, live queries, mutations), Clerk JWT auth |
+| Storage | AWS S3, same region as the Lambda render function |
+| Preview | `@remotion/player` inside a Next.js client component |
+| Export | Remotion Lambda (chunked, parallel) |
+| Transcription | AssemblyAI, model `universal-2` (default), test `universal-3-5-pro` for code-switched speech |
+| Tests | Vitest for logic, `remotion still` for visual checks |
+
+## Repo layout (target)
+
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+/
+  AGENTS.md
+  docs/
+  convex/                 schema, queries, mutations, auth config (backend)
+  app/                    Next.js routes and API handlers
+  components/             UI components (editor, template picker)
+  lib/
+    timeline/             zod schemas, types, helpers
+    captions/             grouping, sync, normalization (pure, tested)
+    asr/                  provider interface + assemblyai adapter
+    aws/                  s3 + remotion lambda clients
+  remotion/               Remotion project (bundled and deployed to S3)
+    index.ts
+    Root.tsx
+    compositions/
+    layers/               VideoLayer, CaptionLayer, (later) TransitionLayer
+    effects/
+  tests/
+```
+# captionkingg
